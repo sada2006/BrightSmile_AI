@@ -1,8 +1,10 @@
 # BrightSmile AI – Autonomous Dental Voice Receptionist
 
-> **📌 Architectural Notice & Deployment Modality**  
-> Unlike traditional full-stack web applications, **BrightSmile AI is a headless, voice-first autonomous agent system**. It intentionally does not use a standard frontend UI (like React or HTML). Instead, the user interface is a direct telephone . The caller simply dials in or joins via a live browser audio session, speaks naturally to the AI receptionist, and all backend orchestration, real-time EHR lookup, conflict resolution, and data persistence execute seamlessly across **n8n Cloud, Google Sheets EHR database, and Telegram Bot API**.
-
+> **📌 Project Type & Deployment Note**  
+> Unlike traditional web apps, **BrightSmile AI is a voice-first AI agent with no visual frontend (like React or HTML)**. The only user interface is a **direct phone**. The caller speaks naturally with the AI receptionist, while the backend handles real-time patient checks, slot booking, Google Sheets updates, and Telegram alerts using **n8n**.
+>
+> **Why this project is demonstrated locally / on test tier:**  
+> The free voice tier only allows **less than 5 minutes of total call time**, and purchasing a dedicated public cloud setup with full live telephony and unlimited minutes costs around **₹1,000+**. Because of this, the project is fully functional and tested locally/on test credentials rather than kept on a paid permanent public deployment.
 ---
 
 ## 🌟 Overview
